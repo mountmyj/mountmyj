@@ -14,6 +14,8 @@
 
 **五子棋** — 单文件 HTML5 Canvas 小游戏：人机四档 AI（入门 / 进阶 / 高手 / 大师）+ 双人对弈，零依赖，打开网页就能玩。[试玩 →](https://mountmyj.github.io/gomoku/) · [源码 →](https://github.com/mountmyj/gomoku)
 
+**专注器** — Windows 11 风格深色 Java Swing 日历 + 沉浸式专注计时器。月视图 / 农历节气 / 日周时间轴 / 事件重复与提醒；纯标准库，JDK 17+。[源码 →](https://github.com/mountmyj/focus-calendar)
+
 </td>
 <td width="44%" valign="top">
 
@@ -23,7 +25,8 @@ Python · Tkinter · Playwright
 requests · m3u8 · AES-128  
 FFmpeg · VLC · pytest  
 MiniCPM-V · Accessibility Service  
-HTML5 Canvas · GitHub Pages
+HTML5 Canvas · GitHub Pages  
+Java · Swing
 
 </td>
 </tr>
