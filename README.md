@@ -1,32 +1,43 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=520&lines=Building+on-device+AI+agents;GUI+automation+%26+Python+tooling" alt="Building on-device AI agents" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=560&lines=Building+small+useful+tools;On-device+AI+%26+creative+canvases" alt="Building small useful tools" />
 
-你好，我是 **mountmyj**。关注端侧 AI Agent 与开发者工具，喜欢把想法拆成最小闭环，做成能跑的原型，再用测试兜住。
+I build small, useful tools — from on-device AI prototypes to creative canvases. I like taking an idea to a working prototype, then covering it with tests.
 
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
-<td width="56%" valign="top">
+<td width="60%" valign="top">
 
-**Selected Projects**
+**Selected Work**
 
-**析影师** — 多平台视频解析与下载桌面工具（VideoParser）。Python + Tkinter：解析爱奇艺 / 腾讯 / 优酷 / B站 / 抖音链接，下载 m3u8 分片、AES-128 解密、FFmpeg 合并，窗口内 VLC 预览；支持取消与重试，91 个单元测试覆盖解析、下载与解密。（代码私有）
+**Xiaocaibi** — A minimal, hand-drawn infinite whiteboard for sketching, diagramming and visual thinking. React + TypeScript + Canvas, with arrow binding, shape transforms and image import.  
+[Live demo](https://mountmyj.github.io/xiaocaibi/) · [Source](https://github.com/mountmyj/xiaocaibi)
 
-**智控先锋** — 端侧手机 GUI Agent 的原型设计。用无障碍服务把界面序列化为紧凑 UI 树，交给端侧 MiniCPM-V 直接输出下一步动作，形成「感知—理解—执行」闭环；目标是在 6GB 内存的中端手机上离线完成基础任务。[设计文档 →](https://github.com/mountmyj/mobile-gui-agent)
+**VideoParser** — Multi-platform video parser and downloader for the desktop. Python + Tkinter; m3u8, AES-128, FFmpeg, VLC preview; 91 unit tests. Private code.
 
-**五子棋** — 单文件 HTML5 Canvas 小游戏：人机四档 AI（入门 / 进阶 / 高手 / 大师）+ 双人对弈，零依赖，打开网页就能玩。[试玩 →](https://mountmyj.github.io/gomoku/) · [源码 →](https://github.com/mountmyj/gomoku)
+**Gomoku** — Single-file HTML5 Canvas Gomoku with four AI levels and local two-player mode. Zero dependencies, runs in the browser.  
+[Play](https://mountmyj.github.io/gomoku/) · [Source](https://github.com/mountmyj/gomoku)
 
-**专注器** — Windows 11 风格深色 Java Swing 日历 + 沉浸式专注计时器。月视图 / 农历节气 / 日周时间轴 / 事件重复与提醒；纯标准库，JDK 17+。[源码 →](https://github.com/mountmyj/focus-calendar)
+**Focus Calendar** — A Windows 11-style dark Java Swing calendar with lunar dates, timeline, events, reminders and a focus timer. Pure JDK, no third-party dependencies.  
+[Source](https://github.com/mountmyj/focus-calendar)
 
 </td>
-<td width="44%" valign="top">
+<td width="40%" valign="top">
 
-**Tech Stack**
+**Toolbox**
 
-Python · Tkinter · Playwright  
-requests · m3u8 · AES-128  
-FFmpeg · VLC · pytest  
-MiniCPM-V · Accessibility Service  
-HTML5 Canvas · GitHub Pages  
-Java · Swing
+**Languages**  
+Python · TypeScript · Java
+
+**Frontend**  
+React · Vite · Tailwind CSS · Zustand
+
+**Canvas**  
+HTML5 Canvas · Rough.js · perfect-freehand
+
+**Desktop & Media**  
+Tkinter · Swing · FFmpeg · VLC
+
+**Tooling**  
+Playwright · pytest · GitHub Actions
 
 </td>
 </tr>
