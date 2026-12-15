@@ -13,7 +13,7 @@ I build small, useful tools — from on-device AI prototypes to creative canvase
 
 **VideoParser** — Multi-platform video parser and downloader for the desktop. Python + Tkinter; m3u8, AES-128, FFmpeg, VLC preview; 91 unit tests. Private code.
 
-**Gomoku** — Single-file HTML5 Canvas Gomoku with four AI levels and local two-player mode. Zero dependencies, runs in the browser.  
+**Gomoku** — Single-file HTML5 Canvas Gomoku with five AI levels, up to a Super difficulty, and local two-player mode. Zero dependencies, runs in the browser.  
 [Play](https://mountmyj.github.io/gomoku/) · [Source](https://github.com/mountmyj/gomoku)
 
 **Focus Calendar** — A Windows 11-style dark Java Swing calendar with lunar dates, timeline, events, reminders and a focus timer. Pure JDK, no third-party dependencies.  
