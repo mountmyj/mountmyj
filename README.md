@@ -8,6 +8,9 @@ I build small, useful tools — from on-device AI prototypes to creative canvase
 
 **Selected Work**
 
+**OpenPhoneUse (智控先锋)** — An on-device AI agent that operates an Android phone in plain language: it reads the accessibility UI tree, then taps, types and moves across apps. Chinese-improved fork of OpenPhoneUse: full Chinese UI, one-tap Shizuku grant, accessibility keep-alive with resume, in-app docs, Qwen China endpoint. Kotlin + Jetpack Compose, 1,844 unit tests.  
+[Source](https://github.com/mountmyj/OpenPhoneUse) · [Project page](https://github.com/mountmyj/mobile-gui-agent) · [APK](https://github.com/mountmyj/OpenPhoneUse/releases/latest)
+
 **Xiaocaibi** — A minimal, hand-drawn infinite whiteboard for sketching, diagramming and visual thinking. React + TypeScript + Canvas, with arrow binding, shape transforms and image import.  
 [Live demo](https://mountmyj.github.io/xiaocaibi/) · [Source](https://github.com/mountmyj/xiaocaibi)
 
@@ -25,7 +28,10 @@ I build small, useful tools — from on-device AI prototypes to creative canvase
 **Toolbox**
 
 **Languages**  
-Python · TypeScript · Java
+Python · TypeScript · Java · Kotlin
+
+**Android**  
+Jetpack Compose · AccessibilityService · Shizuku · Room
 
 **Frontend**  
 React · Vite · Tailwind CSS · Zustand
