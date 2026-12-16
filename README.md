@@ -1,6 +1,6 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=560&lines=Building+small+useful+tools;On-device+AI+%26+creative+canvases" alt="Building small useful tools" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=560&lines=I+build+tools+I+use+myself;A+whiteboard,+a+calendar,+a+video+downloader" alt="I build tools I use myself" />
 
-I build small, useful tools — from on-device AI prototypes to creative canvases. I like taking an idea to a working prototype, then covering it with tests.
+I build tools I use myself: a whiteboard, a focus calendar, a video downloader. Mostly Python, TypeScript and Java.
 
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr>
@@ -8,15 +8,15 @@ I build small, useful tools — from on-device AI prototypes to creative canvase
 
 **Selected Work**
 
-**Sketchpad** — A minimal, hand-drawn infinite whiteboard for sketching, diagramming and visual thinking. React + TypeScript + Canvas, with arrow binding, shape transforms and image import.  
+**Sketchpad** — A whiteboard for sketch-style diagrams. React and TypeScript on Canvas; arrows stay attached to shapes; exports PNG and JSON.  
 [Live demo](https://mountmyj.github.io/xiaocaibi/) · [Source](https://github.com/mountmyj/xiaocaibi)
 
-**VideoParser** — Multi-platform video parser and downloader for the desktop. Python + Tkinter; m3u8, AES-128, FFmpeg, VLC preview; 228 unit tests. Private code.
+**VideoParser** — Downloads from iQIYI, Tencent, Youku, Bilibili and Douyin. Python + Tkinter, HLS/DASH, subtitles, 228 offline tests. Private code.
 
-**Gomoku** — Single-file HTML5 Canvas Gomoku with five AI levels, up to a Super difficulty, and local two-player mode. Zero dependencies, runs in the browser.  
+**Gomoku** — Gomoku in a single HTML file. Five AI levels, local two-player mode, no build step.  
 [Play](https://mountmyj.github.io/gomoku/) · [Source](https://github.com/mountmyj/gomoku)
 
-**FocusCalendar** — A Windows 11-style dark Java Swing calendar with lunar dates, timeline, events, reminders and a focus timer. Pure JDK, no third-party dependencies.  
+**FocusCalendar** — A dark Java Swing calendar: lunar dates, day/week timeline, reminders, and a focus timer. Runs on the JDK alone.  
 [Source](https://github.com/mountmyj/focus-calendar)
 
 </td>
