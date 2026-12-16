@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=560&lines=I+build+tools+I+use+myself;A+whiteboard,+a+calendar,+a+video+downloader" alt="I build tools I use myself" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2F81F7&vCenter=true&width=560&lines=I+build+tools+I+use+myself;Whiteboard,+calendar,+video+downloader" alt="I build tools I use myself" />
 
 I build tools I use myself: a whiteboard, a focus calendar, a video downloader. Mostly Python, TypeScript and Java.
 
